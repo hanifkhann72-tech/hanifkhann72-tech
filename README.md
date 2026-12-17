@@ -9,7 +9,7 @@ I'm a  Software Engineering student passionate about web development and cloud t
 - 🌱 Learning React, AWS, and exploring DevOps.
 - 💻 Interested in building web applications and exploring cloud technologies.
 - 👯 Open to collaborating on beginner-friendly projects.
-- 📫 Reach me at: **hanifkhann72@gmail.com**
+- 📫 Reach me at: <hanifkhann72@gmail.com>
 - ⚡ Fun fact: I love adopting and exploring new technologies!
 
 ### 🛠️ Technologies & Tools
